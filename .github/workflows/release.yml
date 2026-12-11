@@ -17,6 +17,8 @@ on:
 
 jobs:
   release-build:
+    permissions:
+      contents: write
     runs-on: ubuntu-22.04
     outputs:
       release_version: ${{ steps.versions.outputs.RELEASE_VERSION }}
