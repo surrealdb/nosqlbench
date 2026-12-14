@@ -7,7 +7,7 @@ on:
       - edited
       - closed
       - reopened
-  pull_request_target:
+  pull_request_target: # zizmor: ignore[dangerous-triggers] no checkout; the action reads PR and issue text through the API only
     types:
       - opened
       - edited
